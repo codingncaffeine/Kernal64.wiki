@@ -17,8 +17,14 @@ Kernal64 has two kinds of hard drive for keeping your programs:
 In the system folder (Emutastic: Preferences → System Files):
 
 - **The CMD HD boot ROM**, `cmd_hd_bootrom_v280.bin` (16 or 32 KB).
-- **The CMD HD utilities disk**, a `.d81`: the floppy that came with the drive, with the
-  programs that set up a new drive. Only needed to make new drives.
+- **The CMD HD utilities disk**, a `.d64` or `.d81` under any name: the floppy that came with
+  the drive, with the programs that set up a new drive. Only needed to make new drives.
+
+  Its label is **HD UTILITIES** (copies are often named something like `cmd-hd-tools` or
+  `HDUTILS`). What matters is what is on it: it must hold **CREATE SYS**, **REWRITE DOS**,
+  **SYSTEM HEADER**, an **HDOS** file and **GEOS/HD**. Bigger collections of CMD utilities that
+  include these work too. If the disk has HDOS 1.92, the drive gets DOS 1.92 (the last version
+  CMD released); a disk with HDOS 1.82 and its matching SYSTEM HEADER works as well.
 
 ### Making a drive
 
