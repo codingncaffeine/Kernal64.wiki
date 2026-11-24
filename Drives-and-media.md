@@ -41,16 +41,27 @@ original image file is never written.
 
 ## Folder drive
 
-A folder on your computer that the C64 sees as a disk. It is not real Commodore hardware, so
-fast loaders and disk-copying tricks don't work with it. Its files are ordinary files you can
-look at, back up, or put programs into from outside the emulator.
+A folder on your computer that the C64 sees as a disk: **the default place to save, on in every
+game as device 10, with no size limit** beyond your computer's own disk. It is not real
+Commodore hardware, so fast loaders and disk-copying tricks don't work with it. Its files are
+ordinary files you can look at, back up, or add to from outside the emulator.
 
-**Making one:** nothing to make. It is on by default as device 10, and its folder appears the
-first time you save to it: `<content name> Drive` in the save folder (Emutastic:
-`Saves/C64/<game> Drive`).
+**Making one:** nothing to make. The first `SAVE"NAME",10` creates the folder:
+`<content name> Drive` in the save folder. In Emutastic that is `Saves/C64/<game> Drive`; for the
+*Commodore 64 BASIC* entry, which starts with no content, it is `Saves/C64/Kernal64 Drive`.
 
-**Typical use:** keeping the programs you write, with no size limit, and moving files between
-the C64 and your computer.
+**Putting your own files in:** copy `.prg` files (programs) or `.seq` files (data files) into that
+folder. You can create the folder yourself, with exactly that name, before saving anything. Other
+files in it are left alone and not shown to the C64. One file can be up to 64 KB, more than a C64
+program can be.
+
+**Commands:** `LOAD"$",10` lists it, `SAVE"NAME",10` and `LOAD"NAME",10` save and load,
+`SAVE"@:NAME",10` replaces, and `S:` (delete) and `R:` (rename) work on the command channel as
+on a disk (see [Hard drives](Hard-drives#everyday-commands)). The core option *Folder drive* moves it
+to device 9 or 11, or turns it off.
+
+**Typical use:** keeping the programs you write, and moving files between the C64 and your
+computer.
 
 ## Hard drive (CMD HD)
 
