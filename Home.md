@@ -8,6 +8,7 @@ passes the same 1,176 test programs plus 16 that VICE fails; 157 of 165 chip-ver
 (VICE: 143); and CMD hard drives come ready to use. Details in the
 [README](https://github.com/codingncaffeine/Kernal64#what-sets-it-apart).
 
+- [Emutastic](Emutastic): the easiest way to use Kernal64: installing Emutastic, getting the core, adding the ROMs
 - [RetroArch](RetroArch): installing the core by hand until RetroArch lists it
 - [System files](System-files): the ROMs the core needs, and where they go
 - [Content](Content): cartridges, programs, disks, tapes, disk lists
