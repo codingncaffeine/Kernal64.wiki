@@ -1,5 +1,7 @@
 # Hard drives
 
+(How these compare with floppies and tapes: [Drives and media](Drives-and-media).)
+
 Kernal64 has two kinds of hard drive for keeping your programs:
 
 - **The CMD HD**, the SCSI hard drive CMD made for the Commodore 64, emulated as the whole
@@ -21,8 +23,8 @@ In the system folder (Emutastic: Preferences → System Files):
 ### Making a drive
 
 **Emutastic:** right-click a Commodore 64 game (or *Commodore 64 BASIC*) → **New Blank Hard
-Drive…**, pick a size, **Create**. It takes about 20 seconds for 20 MB, and a minute or two for
-2 GB. The drive belongs to that game and is there every time you start it.
+Drive…**, pick a size from 20 MB to 1 GB, **Create**. It takes about 20 seconds for 20 MB and
+about a minute for 1 GB. The drive belongs to that game and is there every time you start it.
 
 **RetroArch:** the drive is the file `<content name>.dhd` in your save folder (`Kernal64.dhd`
 when the core is started with no content), and the core option *CMD HD* must be on (it is by
@@ -32,7 +34,8 @@ A new drive is set up the way its owner would set up a real one, by the drive's 
 its DOS is installed, and the drive is divided into **partitions of 16 MB** (the largest a CMD HD
 partition can be), all formatted and ready. Partition 1 is in use when the drive starts.
 
-The drive's DOS can reach the first **1 GB** of a disk, so on a 2 GB drive the rest stays unused.
+1 GB is the most the drive's DOS can reach on one disk, so that is the largest size offered.
+For more room, use the folder drive, which has no size limit of its own.
 
 Hard drives are not part of Emutastic's GitHub backup because they are too big. Copy the
 `.dhd` file yourself if you want a backup.
@@ -62,7 +65,8 @@ On by default as device 10 (core option *Folder drive*: 10, 9, 11 or off). Its f
 `<content name> Drive` in the save folder (Emutastic: `Saves/C64/<game> Drive`), and each C64
 file is a `NAME.prg` or `NAME.seq` file in it. The same commands as above work with `,10`:
 `LOAD"$",10`, `SAVE"NAME",10`, `LOAD"NAME",10`, `SAVE"@:NAME",10`, and `S:` and `R:` on the
-command channel. Partitions and fast loaders don't apply.
+command channel. There is no size limit except your own disk's; a single file can be up to
+64 KB, more than a C64 program can be. Partitions and fast loaders don't apply.
 
 ## More
 
