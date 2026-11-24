@@ -3,6 +3,11 @@
 A Commodore 64 emulator written from scratch, cycle-exact, shipped as a libretro core for
 RetroArch and Emutastic.
 
+Compared with VICE (3.9): `.nib` disk dumps load directly (VICE needs them converted to `.g64`); it
+passes the same 1,176 test programs plus 16 that VICE fails; 157 of 165 chip-verified SID programs pass
+(VICE: 143); and CMD hard drives come ready to use. Details in the
+[README](https://github.com/codingncaffeine/Kernal64#what-sets-it-apart).
+
 - [System files](System-files): the ROMs the core needs, and where they go
 - [Content](Content): cartridges, programs, disks, tapes, disk lists
 - [Drives and media](Drives-and-media): tape, floppy, folder drive and hard drive: how each is made, what it is for
